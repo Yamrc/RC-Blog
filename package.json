@@ -44,7 +44,7 @@
         "astrojs-atom": "^1.0.263",
         "hastscript": "^9.0.3",
         "katex": "^0.19.1",
-        "markdown-it": "^14.3.3",
+        "markdown-it": "^14.4.0",
         "mdast-util-to-string": "^4.0.0",
         "mermaid": "^11.17.2",
         "pagefind": "^1.6.0",
@@ -61,7 +61,7 @@
         "remark-sectionize": "^2.1.0",
         "sanitize-html": "^2.19.0",
         "sharp": "^0.35.5",
-        "svelte": "^5.61.1",
+        "svelte": "^5.63.0",
         "tailwindcss": "^4.3.3",
         "typescript": "^5.9.3",
         "unist-util-visit": "^5.2.0"
